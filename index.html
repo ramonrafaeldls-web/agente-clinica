@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel · Agentes de atendimento</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form id="form-login" class="login-card">
+    <div class="marca"><span class="logo">A</span> Atende Painel</div>
+    <label>Senha do painel<input type="password" id="senha" autocomplete="current-password" required></label>
+    <p id="login-erro" class="erro"></p>
+    <button class="btn prim" type="submit">Entrar</button>
+  </form>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="lateral">
+    <div class="marca"><span class="logo">A</span> Atende Painel</div>
+    <a href="#/" class="nav" data-rota="geral">Visão geral</a>
+    <div class="secao">Clínicas</div>
+    <div id="lista-clinicas"></div>
+    <button id="nova-clinica" class="btn fantasma">+ Nova clínica</button>
+    <div class="espaco"></div>
+    <button id="sair" class="btn fantasma">Sair</button>
+  </aside>
+  <main id="principal" class="principal"></main>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
